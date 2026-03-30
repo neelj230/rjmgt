@@ -40,9 +40,9 @@ export const properties: Property[] = [
     },
     incomeRestricted: true,
     incomeDetails:
-      'Income-restricted under tax credit program. Income limits: 1 person $52,440, 2 people $59,940, 3 people $67,440.',
-    applicationFee: 55,
-    depositInfo: 'Contact office for deposit details',
+      'Income-restricted under tax credit program. Contact office for current income limits.',
+    applicationFee: 0,
+    depositInfo: 'Contact office for details',
     leaseTerms: 'Contact office for lease terms',
     schoolDistrict: ['Tigard-Tualatin School District'],
     images: [
@@ -63,7 +63,6 @@ export const properties: Property[] = [
       'On-site laundry and management',
       'Quiet Tigard neighborhood',
       'Top level apartment',
-      'Application fee $55 per adult 18+',
     ],
     zillowUrl: 'https://www.zillow.com/b/hawthorne-villa-tigard-or-5jBSfk/',
   },
@@ -114,8 +113,8 @@ export const properties: Property[] = [
       details: 'No pets allowed.',
     },
     incomeRestricted: false,
-    applicationFee: 60,
-    depositInfo: 'Contact office for deposit details',
+    applicationFee: 0,
+    depositInfo: 'Contact office for details',
     leaseTerms: 'Contact office for lease terms',
     transitInfo: 'Near MAX Blue Line light rail',
     images: [
@@ -136,7 +135,6 @@ export const properties: Property[] = [
       'Water, sewer, and garbage included',
       'Electric appliances and garbage disposal',
       'Patio available on ground floor units',
-      'Application fee $60 per adult 18+',
     ],
     zillowUrl: 'https://www.zillow.com/apartments/portland-or/pinewood-station-apartments/5Xyry8/',
   },
@@ -146,7 +144,7 @@ export const properties: Property[] = [
     name: 'Valley Oaks',
     tagline: 'Pet-friendly two-bedroom apartments in Beaverton',
     description:
-      'Valley Oaks is a welcoming apartment community on SW 170th Ave in Beaverton. These spacious two-bedroom, one-bathroom apartments are just a mile from the MAX light rail and walking distance to shopping, restaurants, and banks. Pets are welcome here, and water, sewer, and garbage are included in your rent. Ask about our move-in special!',
+      'Valley Oaks is a welcoming apartment community on SW 170th Ave in Beaverton. These spacious two-bedroom, one-bathroom apartments are just a mile from the MAX light rail and walking distance to shopping, restaurants, and banks. Pets are welcome here, and water, sewer, and garbage are included in your rent.',
     address: {
       street: '3425 SW 170th Ave',
       city: 'Beaverton',
@@ -164,8 +162,7 @@ export const properties: Property[] = [
       },
     ],
     pricing: {
-      displayText: '$1,495/month',
-      startingAt: 1495,
+      displayText: 'Call for current rates and availability',
     },
     amenities: [
       { name: 'Water/Sewer/Garbage Included', icon: 'droplets', category: 'unit' },
@@ -181,8 +178,8 @@ export const properties: Property[] = [
       details: 'Up to two approved pets per unit. Additional pet deposits and fees apply.',
     },
     incomeRestricted: false,
-    applicationFee: 55,
-    depositInfo: '$1,000 - $2,000 security deposit',
+    applicationFee: 0,
+    depositInfo: 'Contact office for details',
     leaseTerms: 'Contact office for lease terms',
     transitInfo: '1 mile to Merlo 158th Ave MAX station',
     schoolDistrict: ['Barnes Elementary', 'Meadow Park Middle', 'Westview High'],
@@ -202,12 +199,10 @@ export const properties: Property[] = [
       { src: '/images/properties/valley-oaks/laundry-room-1.jpg', alt: 'On-site laundry room' },
     ],
     highlights: [
-      'Half off first month\'s rent (limited time)',
       'Pets welcome — up to 2 per unit',
       'Water, sewer, and garbage included',
       '1 mile to MAX light rail',
       'Walking distance to shopping and dining',
-      '$1,495/month for a 2-bedroom',
     ],
     zillowUrl: 'https://www.zillow.com/apartments/beaverton-or/valley-oaks-apartments/63fCqQ/',
   },
@@ -237,8 +232,7 @@ export const properties: Property[] = [
       },
     ],
     pricing: {
-      displayText: '$1,550/month',
-      startingAt: 1550,
+      displayText: 'Call for current rates and availability',
     },
     amenities: [
       { name: 'Washer/Dryer in Unit', icon: 'wash', category: 'unit' },
@@ -253,9 +247,9 @@ export const properties: Property[] = [
       details: 'No pets allowed. No smoking.',
     },
     incomeRestricted: false,
-    applicationFee: 55,
-    depositInfo: 'Deposit varies based on screening results',
-    leaseTerms: '1 year lease required',
+    applicationFee: 0,
+    depositInfo: 'Contact office for details',
+    leaseTerms: 'Contact office for lease terms',
     transitInfo: 'Near MAX Blue Line light rail',
     images: [
       { src: '/images/properties/burnside-firs/exterior-1.jpg', alt: 'Burnside Firs exterior' },
@@ -276,7 +270,6 @@ export const properties: Property[] = [
       'Water, sewer, and garbage included',
       'Assigned off-street parking',
       'Near MAX Blue Line',
-      '1 year lease required',
     ],
   },
 
@@ -336,19 +329,21 @@ export const properties: Property[] = [
       details: 'Contact office for pet policy details.',
     },
     incomeRestricted: false,
-    applicationFee: 55,
-    depositInfo: 'Contact office for deposit details',
-    leaseTerms: '12 month lease',
+    applicationFee: 0,
+    depositInfo: 'Contact office for details',
+    leaseTerms: 'Contact office for lease terms',
     walkScore: 76,
     bikeScore: 90,
     transitInfo: 'Near Hwy 99W',
     schoolDistrict: ['Mabel Rush Elementary', 'Mountain View Middle', 'Newberg Senior High'],
-    images: [],
+    images: [
+      { src: '/images/properties/cedar-terrace/exterior-1.jpg', alt: 'Cedar Terrace exterior' },
+    ],
     highlights: [
       'Walk Score 76, Bike Score 90',
       'Townhouse-style floor plans',
       'Washer/dryer in 3-bedroom units',
-      'Central laundry facility (3 washers/3 dryers)',
+      'Central laundry facility',
       'Near George Fox University',
       'Water, sewer, and garbage included',
     ],
@@ -380,8 +375,7 @@ export const properties: Property[] = [
       },
     ],
     pricing: {
-      displayText: '$1,500/month',
-      startingAt: 1500,
+      displayText: 'Call for current rates and availability',
     },
     amenities: [
       { name: 'Washer/Dryer in Unit', icon: 'wash', category: 'unit' },
@@ -394,8 +388,8 @@ export const properties: Property[] = [
       details: 'No pets allowed. Emotional support animals with proper documentation are welcome.',
     },
     incomeRestricted: false,
-    applicationFee: 60,
-    depositInfo: '$1,500 security deposit',
+    applicationFee: 0,
+    depositInfo: 'Contact office for details',
     leaseTerms: 'Contact office for lease terms',
     images: [
       { src: '/images/properties/canby-townhomes/exterior-1.jpg', alt: 'Canby Townhomes exterior' },
@@ -417,7 +411,6 @@ export const properties: Property[] = [
       'Downtown Canby location',
       'Bedrooms and full bath upstairs',
       'Kitchen and family room downstairs',
-      '$1,500/month',
     ],
   },
 
@@ -447,7 +440,7 @@ export const properties: Property[] = [
     },
     incomeRestricted: false,
     applicationFee: 0,
-    depositInfo: 'Contact office for deposit details',
+    depositInfo: 'Contact office for details',
     leaseTerms: 'Contact office for lease terms',
     images: [
       { src: '/images/properties/trymax-apartments/exterior-1.jpg', alt: 'Trymax Apartments exterior' },

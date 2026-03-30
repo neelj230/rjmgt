@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { Menu, X, Phone, ChevronDown } from "lucide-react";
 
 const properties = [
@@ -55,9 +56,18 @@ export function Navbar() {
           {/* Logo */}
           <Link
             href="/"
-            className="font-heading text-2xl md:text-[1.7rem] text-text"
+            className="flex items-center gap-2.5"
           >
-            RJ Management
+            <Image
+              src="/images/logo.png"
+              alt="RJ Management"
+              width={36}
+              height={36}
+              className="w-8 h-8 md:w-9 md:h-9"
+            />
+            <span className="font-heading text-2xl md:text-[1.7rem] text-text">
+              RJ Management
+            </span>
           </Link>
 
           {/* Desktop Nav */}

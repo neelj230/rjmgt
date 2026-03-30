@@ -38,7 +38,7 @@ export default function ApplyPage() {
               {
                 num: "2",
                 title: "Complete an Application",
-                desc: "Fill out an application for each adult (18+) who will be living in the unit. Application fees range from $55–$60 per adult depending on the property.",
+                desc: "Fill out an application for each adult (18+) who will be living in the unit. Contact the property office for application fee details.",
               },
               {
                 num: "3",
@@ -80,7 +80,7 @@ export default function ApplyPage() {
             {[
               "Valid government-issued photo ID",
               "Proof of income (recent paystubs)",
-              "Application fee ($55–$60 per adult 18+)",
+              "Application fee (contact property office for amount)",
               "Security deposit (varies by property and screening)",
               "References from previous landlords",
             ].map((item) => (
@@ -118,8 +118,7 @@ export default function ApplyPage() {
                     {property.name}
                   </Link>
                   <p className="text-sm text-text-muted mt-0.5">
-                    {property.address.city}, {property.address.state} ·
-                    ${property.applicationFee}/adult
+                    {property.address.city}, {property.address.state}
                   </p>
                 </div>
                 <a

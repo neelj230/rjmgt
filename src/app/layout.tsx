@@ -24,6 +24,13 @@ export const metadata: Metadata = {
   },
   description:
     "Quality apartments and townhomes across the Portland, Oregon metro area. Professionally managed properties in Tigard, Beaverton, Newberg, Canby, and Portland.",
+  icons: {
+    icon: [
+      { url: "/favicon-32.png", sizes: "32x32", type: "image/png" },
+      { url: "/favicon-16.png", sizes: "16x16", type: "image/png" },
+    ],
+    apple: "/apple-touch-icon.png",
+  },
 };
 
 export default function RootLayout({

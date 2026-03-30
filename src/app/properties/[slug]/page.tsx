@@ -221,7 +221,6 @@ export default async function PropertyDetailPage({
                 <div className="text-text-muted">
                   {[
                     { label: "Rent", value: property.pricing.displayText },
-                    { label: "Application Fee", value: `$${property.applicationFee}/adult` },
                     { label: "Deposit", value: property.depositInfo },
                     { label: "Lease", value: property.leaseTerms },
                     { label: "Pets", value: property.petPolicy.details },
